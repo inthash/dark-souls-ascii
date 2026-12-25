@@ -1,0 +1,23 @@
+{
+  "id": "11_anor_londo_sunrise",
+  "title": "Anor Londo \u2014 City of the Gods",
+  "category": "World & Relics",
+  "description": "Golden-amber sunset sky behind the soaring Gothic spires, flying buttresses, glowing rose window, and arched viaducts of Anor Londo with drifting clouds and silent birds.",
+  "tags": [
+    "dark-souls",
+    "anor-londo",
+    "cathedral",
+    "sunset",
+    "architecture",
+    "vista"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/11_anor_londo_sunrise.gif",
+  "ascii": "ascii/11_anor_londo_sunrise.txt",
+  "frames": 30,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 3210,
+  "size_kb": 3402.0
+}

@@ -1,0 +1,22 @@
+{
+  "id": "02_bonfire_lit",
+  "title": "BONFIRE LIT",
+  "category": "Icons & Bonfires",
+  "description": "Twisted coiled iron sword plunged diagonally into a skull-and-ash mound inside a stone cavern arch, wrapped in multi-layered ASCII flames as a translucent golden BONFIRE LIT ribbon sweeps across.",
+  "tags": [
+    "bonfire",
+    "coiled-sword",
+    "firelink",
+    "flames",
+    "banner"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/02_bonfire_lit.gif",
+  "ascii": "ascii/02_bonfire_lit.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 3008,
+  "size_kb": 2341.9
+}

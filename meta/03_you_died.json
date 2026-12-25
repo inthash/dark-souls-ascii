@@ -1,0 +1,22 @@
+{
+  "id": "03_you_died",
+  "title": "YOU DIED",
+  "category": "Icons & Bonfires",
+  "description": "Moonlight-slate silhouette of a fluted knight collapsing onto one knee beside a fading ember as his sword slips forward under drifting ash and a massive crimson YOU DIED banner.",
+  "tags": [
+    "you-died",
+    "knight",
+    "death",
+    "ash",
+    "crimson"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/03_you_died.gif",
+  "ascii": "ascii/03_you_died.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 3200,
+  "size_kb": 1449.1
+}

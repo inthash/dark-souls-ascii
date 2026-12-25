@@ -1,0 +1,23 @@
+{
+  "id": "07_gwyn_lord_of_cinder",
+  "title": "Gwyn, Lord of Cinder",
+  "category": "Bosses & Legends",
+  "description": "Gwyn, Lord of Cinder standing before the charred amber eclipse of the Kiln of the First Flame, dark gold crown and flowing white beard streaming in the ash wind as his flaming Great Lord Greatsword cleaves blazing arcs.",
+  "tags": [
+    "gwyn",
+    "lord-of-cinder",
+    "kiln",
+    "fire",
+    "boss",
+    "dark-souls"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/07_gwyn_lord_of_cinder.gif",
+  "ascii": "ascii/07_gwyn_lord_of_cinder.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2705,
+  "size_kb": 2938.1
+}

@@ -1,0 +1,23 @@
+{
+  "id": "12_darksign_eclipse",
+  "title": "The Darksign",
+  "category": "World & Relics",
+  "description": "Macro eclipse of the accursed Darksign: a razor-sharp pitch-black circular void ringed in molten fire with curling flame tongues, dripping embers, and rising ash.",
+  "tags": [
+    "dark-souls",
+    "darksign",
+    "eclipse",
+    "fire",
+    "ember",
+    "icon"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/12_darksign_eclipse.gif",
+  "ascii": "ascii/12_darksign_eclipse.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 3008,
+  "size_kb": 1476.0
+}

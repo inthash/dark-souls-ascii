@@ -1,0 +1,22 @@
+{
+  "id": "04_praise_the_sun",
+  "title": "Solaire of Astora \u2014 Praise the Sun",
+  "category": "Icons & Bonfires",
+  "description": "Lore-accurate Solaire of Astora on a weathered Undead Parish balcony in his iconic Y-pose before a colossal radiant Sun and rotating diagonal god-ray wedges.",
+  "tags": [
+    "solaire",
+    "praise-the-sun",
+    "astora",
+    "undead-parish",
+    "sunlight"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/04_praise_the_sun.gif",
+  "ascii": "ascii/04_praise_the_sun.txt",
+  "frames": 30,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2790,
+  "size_kb": 3189.7
+}

@@ -1,0 +1,23 @@
+{
+  "id": "09_elite_knight_estus",
+  "title": "Elite Knight \u2014 Estus Flask",
+  "category": "World & Relics",
+  "description": "Chosen Undead in Astora Elite Knight armor kneeling beside a crackling amber bonfire, raising a glowing golden Estus Flask as healing embers swirl and the HP bar refills.",
+  "tags": [
+    "dark-souls",
+    "elite-knight",
+    "estus",
+    "bonfire",
+    "astora",
+    "healing"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/09_elite_knight_estus.gif",
+  "ascii": "ascii/09_elite_knight_estus.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2980,
+  "size_kb": 2340.4
+}

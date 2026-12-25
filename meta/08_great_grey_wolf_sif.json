@@ -1,0 +1,23 @@
+{
+  "id": "08_great_grey_wolf_sif",
+  "title": "Great Grey Wolf Sif",
+  "category": "Bosses & Legends",
+  "description": "Great Grey Wolf Sif standing vigil before the huge cyan-white moon of Darkroot Garden, gripping Artorias's colossal greatsword horizontally in her jaws and sweeping gleaming moonlight arcs through drifting pale leaves.",
+  "tags": [
+    "sif",
+    "great-grey-wolf",
+    "darkroot",
+    "moonlight",
+    "boss",
+    "dark-souls"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/08_great_grey_wolf_sif.gif",
+  "ascii": "ascii/08_great_grey_wolf_sif.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2910,
+  "size_kb": 1976.3
+}

@@ -1,0 +1,23 @@
+{
+  "id": "10_mimic_chest",
+  "title": "The Mimic Chest",
+  "category": "World & Relics",
+  "description": "Iron-banded dungeon chest with a chain curving straight forward snaps violently open into jagged white fangs, curling crimson tongue, wide glowing eyes, and lunging claw-arms.",
+  "tags": [
+    "dark-souls",
+    "mimic",
+    "chest",
+    "avarice",
+    "dungeon",
+    "ambush"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/10_mimic_chest.gif",
+  "ascii": "ascii/10_mimic_chest.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2770,
+  "size_kb": 2307.1
+}

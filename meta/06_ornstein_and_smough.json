@@ -1,0 +1,23 @@
+{
+  "id": "06_ornstein_and_smough",
+  "title": "Ornstein & Smough \u2014 Anor Londo",
+  "category": "Bosses & Legends",
+  "description": "Dragonslayer Ornstein and Executioner Smough in the sunlit Anor Londo cathedral beneath the golden stained-glass rose window, alternating crackling cyan-gold spear lightning lunges with colossal golden hammer ground slams.",
+  "tags": [
+    "ornstein",
+    "smough",
+    "anor-londo",
+    "cathedral",
+    "boss",
+    "dark-souls"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/06_ornstein_and_smough.gif",
+  "ascii": "ascii/06_ornstein_and_smough.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2815,
+  "size_kb": 4800.7
+}

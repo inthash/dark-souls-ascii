@@ -1,0 +1,22 @@
+{
+  "id": "05_artorias_abysswalker",
+  "title": "Knight Artorias \u2014 The Abysswalker",
+  "category": "Bosses & Legends",
+  "description": "Lore-accurate Knight Artorias in the moonlit Oolacile coliseum: pointed wolf-crested helm, flowing cobalt-blue plume, broken limp left arm, and greatsword trailing swirling Abyssal violet-magenta flames into a devastating somersault slam.",
+  "tags": [
+    "artorias",
+    "abysswalker",
+    "oolacile",
+    "boss",
+    "dark-souls"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/05_artorias_abysswalker.gif",
+  "ascii": "ascii/05_artorias_abysswalker.txt",
+  "frames": 32,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 2685,
+  "size_kb": 2305.0
+}

@@ -1,0 +1,22 @@
+{
+  "id": "01_dark_souls_title",
+  "title": "DARK SOULS \u2014 Title Screen",
+  "category": "Icons & Bonfires",
+  "description": "Regal warm-charcoal Gothic cathedral arch framing custom serif DARK SOULS lettering with molten ember glow, sweeping shimmer, rising embers, and a gently blinking prompt.",
+  "tags": [
+    "title",
+    "lordran",
+    "gothic",
+    "embers",
+    "age-of-fire"
+  ],
+  "cols": 104,
+  "rows": 38,
+  "gif": "gifs/01_dark_souls_title.gif",
+  "ascii": "ascii/01_dark_souls_title.txt",
+  "frames": 30,
+  "width": 832,
+  "height": 570,
+  "duration_total_ms": 3000,
+  "size_kb": 2387.4
+}

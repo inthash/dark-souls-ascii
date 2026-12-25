@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+_qa/
+_test_*.png
+.DS_Store
+Thumbs.db
